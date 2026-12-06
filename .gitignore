@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Outputs & local test videos
+outputs/
+runs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+!models/yolov8n.pt
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

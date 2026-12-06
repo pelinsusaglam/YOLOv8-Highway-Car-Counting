@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "highway-car-counting"
+version = "1.0.0"
+description = "YOLOv8-powered directional highway vehicle detection, tracking, and counting pipeline."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Pelinsu Saglam" }]
+keywords = ["yolov8", "computer-vision", "vehicle-counting", "object-tracking", "opencv"]
+dependencies = [
+    "lap>=0.5.12",
+    "numpy>=1.23.0",
+    "opencv-python>=4.8.0",
+    "ultralytics>=8.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "mypy>=1.8.0",
+]
+
+[project.scripts]
+highway-count = "highway_car_counting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.mypy]
+python_version = "3.8"
+mypy_path = "src"
+ignore_missing_imports = true
+warn_unused_ignores = true

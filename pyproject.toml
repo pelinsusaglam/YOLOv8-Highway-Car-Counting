@@ -36,7 +36,6 @@ testpaths = ["tests"]
 addopts = "-v"
 
 [tool.mypy]
-python_version = "3.8"
 mypy_path = "src"
 ignore_missing_imports = true
 warn_unused_ignores = true
